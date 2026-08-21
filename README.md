@@ -12,3 +12,12 @@ first let's connect to openvpn using sudo openvpn --config "/mnt/c/filename----
 6 anonymous is the username you can use when you are allowed to login as a guest 
                                                                                                                                                                     7 now we are getting into a little networking and burp suite coming into hand when you have to identify the response code 
 8 at the end wehave some simple linux commands like ls and CD to find a cat the files and well that's it 
+Overall fawn it's mainly a beginner lesson in FTP enumeration and basic file transfer.
+
+A user would learn:
+
+Basic Nmap scanning — identifying open ports and services.
+Recognizing FTP — understanding that port 21 commonly indicates FTP.
+Service enumeration — figuring out what FTP server/version is running.
+Anonymous FTP — checking whether the server permits anonymous login.
+FTP commands — basic commands such as: ls cat cd telnet etc 
